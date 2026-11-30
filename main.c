@@ -27,7 +27,6 @@ int main(void)
             min = data[i];
         }
     }
-
     printf("%d,%d", max, min);
     return 0;
 }
